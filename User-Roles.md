@@ -11,6 +11,8 @@
 - Generate attendance reports for a specific period
 - Manually correct attendance records when required
 - Ensure proper documentation for attendance changes
+- Register and manage employees
+
 
 ## Employee
 - Time-in and time-out using a biometric device
