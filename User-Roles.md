@@ -16,7 +16,6 @@
 
 ## Employee
 - Time-in and time-out using a biometric device
-- View personal attendance history (if permitted)
 - Receive confirmation of successful time-in/time-out
 
 [Back to Home](Home)
