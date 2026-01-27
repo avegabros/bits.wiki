@@ -1,0 +1,30 @@
+# Biometric Integrated Timekeeping System
+
+The Biometric Integrated Timekeeping System is designed to automate and secure the process of employee timekeeping using biometric authentication.  
+It ensures accurate attendance records, reduces manual errors, and provides HR and management with reliable data for reporting and monitoring.
+
+---
+
+## Table of Contents
+
+1. [Goals](Goals)
+2. [Non-Goals](Non-Goals)
+3. [User Roles](User-Roles)
+4. [Use Cases](Use-Cases)
+5. [System Environment](System-Environment)
+6. [Technologies](Technologies)
+7. [References](References)
+
+---
+
+## Key Features
+- Biometric time-in and time-out for employees
+- Accurate and secure attendance records
+- User roles for Admin, HR, and Employee
+- Attendance report generation for HR and management
+- Manual correction of attendance by HR when necessary
+
+This system is intended to streamline the timekeeping process and improve operational efficiency for the organization.
+
+
+
