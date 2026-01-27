@@ -17,5 +17,6 @@
 ## Employee
 - Time-in and time-out using a biometric device
 - Receive confirmation of successful time-in/time-out
+- Register
 
 [Back to Home](Home)
