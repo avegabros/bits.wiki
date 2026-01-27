@@ -6,7 +6,7 @@ The system is deployed across multiple environments to ensure stability, reliabi
 - Used by developers to build and test new features locally.
 - Allows experimentation without affecting production data.
 
-## Staging Environment (Optional)
+## Staging Environment 
 - Pre-production environment mirroring the live system.
 - Used for final testing and validation of new features before deployment.
 
