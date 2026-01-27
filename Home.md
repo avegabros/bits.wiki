@@ -13,7 +13,7 @@ It ensures accurate attendance records, reduces manual errors, and provides HR a
 4. [Use Cases](Use-Cases)
 5. [System Environment](System-Environment)
 6. [Technologies](Technologies)
-7. [References](References)
+
 
 ---
 
@@ -27,4 +27,6 @@ It ensures accurate attendance records, reduces manual errors, and provides HR a
 This system is intended to streamline the timekeeping process and improve operational efficiency for the organization.
 
 
+FOR MORE INFORMATION:
 
+[PROJECTBITS.pptx](https://github.com/user-attachments/files/24873156/PROJECTBITS.pptx)
