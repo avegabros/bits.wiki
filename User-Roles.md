@@ -5,6 +5,7 @@
 - Manage biometric devices
 - Assign or update user roles and permissions
 - Monitor system logs for auditing
+- View employee attendance records
 
 ## HR Timekeeper
 - View employee attendance records
