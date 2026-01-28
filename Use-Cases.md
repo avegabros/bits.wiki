@@ -24,9 +24,10 @@ Then the system rejects the request
 And displays a duplicate time-in warning
 
 ## System Unavailable
-Given the biometric device is disconnected or offline  
-When the employee attempts to time in or time out  
-Then the system displays a device unavailable message  
-And no record is saved
+Given the device is offline or disconnected. 
+When the employee scans their fingerprint. 
+Then the device stores the log in its local memory. 
+And allows the employee to pass (if controlling a door) or beeps success. 
+Later, when the connection is restored, the Backend synchronizes (downloads) the stored logs. 
 
 [Back to Home](Home)
