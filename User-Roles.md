@@ -18,6 +18,6 @@
 ## Employee
 - Time-in and time-out using a biometric device
 - Receive confirmation of successful time-in/time-out
-- Register Account
+- Authenticate Via Biometrics
 
 [Back to Home](Home)
