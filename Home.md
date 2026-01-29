@@ -14,7 +14,7 @@ It ensures accurate attendance records, reduces manual errors, and provides HR a
 5. [System Environment](System-Environment)
 6. [Technologies](Technologies)
 7. [Sprint Plan](Sprint-Plan)
-
+8. [Risks](Risks)
 ---
 
 ## Key Features
