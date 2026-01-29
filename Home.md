@@ -34,4 +34,5 @@ FOR MORE INFORMATION:
 
 
 <img width="561" height="393" alt="BITS drawio (2)" src="https://github.com/user-attachments/assets/2e3f5957-d98f-48eb-bb8c-cbff54c989bb" />
-<img width="782" height="1041" alt="BITSgherkin drawio" src="https://github.com/user-attachments/assets/c2059e66-b3d5-4aba-8f8b-c0141422ff06" />
+
+<img width="626" height="833" alt="BITSgherkin drawio (3)" src="https://github.com/user-attachments/assets/eb87da6b-4add-448b-9dc4-451b89819bae" />
