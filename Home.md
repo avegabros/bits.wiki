@@ -30,4 +30,4 @@ This system is intended to streamline the timekeeping process and improve operat
 FOR MORE INFORMATION:
 
 [PROJECTBITS.pptx](https://github.com/user-attachments/files/24873156/PROJECTBITS.pptx)
-[BITS.drawio](https://github.com/user-attachments/files/24925548/BITS.drawio)
+
