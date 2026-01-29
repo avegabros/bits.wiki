@@ -32,3 +32,4 @@ FOR MORE INFORMATION:
 [PROJECTBITS.pptx](https://github.com/user-attachments/files/24873156/PROJECTBITS.pptx)
 
 
+<img width="570" height="402" alt="BITS drawio (1)" src="https://github.com/user-attachments/assets/fac2fd92-0341-4d8c-9ae2-5abdd2974e48" />
