@@ -13,7 +13,7 @@ It ensures accurate attendance records, reduces manual errors, and provides HR a
 4. [Use Cases](Use-Cases)
 5. [System Environment](System-Environment)
 6. [Technologies](Technologies)
-7. [Sprint Plan](Sprint Plan)
+7. [Sprint Plan](Sprint-Plan)
 
 ---
 
