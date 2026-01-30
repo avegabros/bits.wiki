@@ -33,28 +33,3 @@ FOR MORE INFORMATION:
 
 
 
-@startuml
-left to right direction
-
-actor Employee
-actor "HR Staff" as HR
-actor Admin
-
-rectangle "Biometric Integrated Timekeeping System" {
-
-  Employee -- (Record Time-In)
-  Employee -- (Record Time-Out)
-  
-
-  (Record Time-In) .> (Authenticate via Biometric) : <<include>>
-  (Record Time-Out) .> (Authenticate via Biometric) : <<include>>
-
-  HR -- (View Attendance Records)
-  HR -- (Generate Attendance Reports)
-  HR -- (Manage Employee Profiles)
-
-  Admin -- (Manage User Accounts)
-  Admin -- (Assign Roles)
-  Admin -- (View All Attendance Records)
-}
-@enduml
