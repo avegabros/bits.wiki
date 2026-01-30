@@ -31,35 +31,6 @@ FOR MORE INFORMATION:
 
 [PROJECTBITS.pptx](https://github.com/user-attachments/files/24873156/PROJECTBITS.pptx)
 
-## Use Case Diagram (plantuml Source)
-
-```plantuml
-@startuml
-left to right direction
-
-actor Employee
-actor "HR Staff" as HR
-actor Admin
-
-rectangle "Biometric Integrated Timekeeping System" {
-
-  Employee -- (Record Time-In)
-  Employee -- (Record Time-Out)
-  Employee -- (View Attendance History)
-
-  (Record Time-In) .> (Authenticate via Biometric) : <<include>>
-  (Record Time-Out) .> (Authenticate via Biometric) : <<include>>
-
-  HR -- (View Attendance Records)
-  HR -- (Generate Attendance Reports)
-  HR -- (Manage Employee Profiles)
-
-  Admin -- (Manage User Accounts)
-  Admin -- (Assign Roles)
-  Admin -- (View All Attendance Records)
-}
-@enduml
-
 
 
 ## Rendered Diagram
