@@ -33,7 +33,6 @@ FOR MORE INFORMATION:
 
 
 
-## Rendered Diagram
+![Use Case Diagram](https://www.plantuml.com/plantuml/svg/bP3FIiD06CJl-nHZJkqXFe2KqWXYUn0bLU_hPf8kxf-o-Q8KyTrDJMag5S5ZlldDP7OMhUWadNVgGZRqX4cIQ__2f1nhWKGassm4bKqqOcDGIXk92JT-w-AEF7ncon9hqNMTGRTObeTpKNdRM_PU7Hf7PDSsUago1giWR98MLdYqdg_areO6wrqhz1a-bCBnByXpJ4gQc0OuNuNfN_9z9tjTAPpPS3d7fEXamo3MQ27UhCQnrXHNcCriCAwhE9yhd0N_Dq6Xt-ExuRFbEmeHXae7Gmp1xNGaRXcud-GdjOr9Jgax7NJ3yVKFATRMiKSKXibFiQUM2OKniGj3oaWKRMkRW38wZif9LUT-hVkf5lsjy-uB)
 
-<img width="545" height="743" alt="diagram1" src="https://github.com/user-attachments/assets/001d632c-628e-40a8-879f-ee1b8d3c71c0" />
 
