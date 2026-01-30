@@ -62,8 +62,9 @@ rectangle "Biometric Integrated Timekeeping System" {
 }
 @enduml
 
+<img width="545" height="743" alt="diagram1" src="https://github.com/user-attachments/assets/ccf156b9-9a98-4454-a534-a8ba5dd2292d" />
 
 
-<img width="545" height="743" alt="diagram1" src="https://github.com/user-attachments/assets/da157cb3-8e05-4aa8-a8b5-0549803cf088" />
+
 
 
