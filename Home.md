@@ -31,55 +31,6 @@ FOR MORE INFORMATION:
 
 [PROJECTBITS.pptx](https://github.com/user-attachments/files/24873156/PROJECTBITS.pptx)
 
-## Use Case Diagram (PlantUML Source)
-
-```plantuml
-@startuml
-left to right direction
-
-actor Employee
-actor "HR Staff" as HR
-actor Admin
-
-rectangle "Biometric Integrated Timekeeping System" {
-
-  Employee -- (Record Time-In)
-  Employee -- (Record Time-Out)
-  Employee -- (View Attendance History)
-
-  (Record Time-In) .> (Authenticate via Biometric) : <<include>>
-  (Record Time-Out) .> (Authenticate via Biometric) : <<include>>
-
-  HR -- (View Attendance Records)
-  HR -- (Generate Attendance Reports)
-  HR -- (Manage Employee Profiles)
-
-  Admin -- (Manage User Accounts)
-  Admin -- (Assign Roles)
-  Admin -- (View All Attendance Records)
-}
-@enduml
-
-
-📌 This:
-- Shows **PlantUML source**
-- Proves modeling was done properly
-- Is totally acceptable for supervisors
-
----
-
-### 🟢 Step 3: Add the rendered image
-
-1. Generate the diagram at 👉 https://plantuml.com/plantuml  
-2. Download it as **PNG**
-3. Upload the image to the Wiki page (drag & drop)
-
-Then embed it:
-
-```markdown
-## Rendered Diagram
-
-![Use Case Diagram](Use-Case-Diagram.png)
 
 
 
