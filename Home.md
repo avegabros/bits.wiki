@@ -33,4 +33,37 @@ FOR MORE INFORMATION:
 
 
 
+## Use Case Diagram (PlantUML Source)
+
+```plantuml
+@startuml
+left to right direction
+
+actor Employee
+actor "HR Staff" as HR
+actor Admin
+
+rectangle "Biometric Integrated Timekeeping System" {
+
+  Employee -- (Record Time-In)
+  Employee -- (Record Time-Out)
+  Employee -- (View Attendance History)
+
+  (Record Time-In) .> (Authenticate via Biometric) : <<include>>
+  (Record Time-Out) .> (Authenticate via Biometric) : <<include>>
+
+  HR -- (View Attendance Records)
+  HR -- (Generate Attendance Reports)
+  HR -- (Manage Employee Profiles)
+
+  Admin -- (Manage User Accounts)
+  Admin -- (Assign Roles)
+  Admin -- (View All Attendance Records)
+}
+@enduml
+
+
+
+<img width="545" height="743" alt="diagram1" src="https://github.com/user-attachments/assets/da157cb3-8e05-4aa8-a8b5-0549803cf088" />
+
 
