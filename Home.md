@@ -33,6 +33,28 @@ FOR MORE INFORMATION:
 
 
 
-<img width="561" height="393" alt="BITS drawio (2)" src="https://github.com/user-attachments/assets/2e3f5957-d98f-48eb-bb8c-cbff54c989bb" />
+@startuml
+left to right direction
 
-<img width="626" height="833" alt="BITSgherkin drawio (3)" src="https://github.com/user-attachments/assets/eb87da6b-4add-448b-9dc4-451b89819bae" />
+actor Employee
+actor "HR Staff" as HR
+actor Admin
+
+rectangle "Biometric Integrated Timekeeping System" {
+
+  Employee -- (Record Time-In)
+  Employee -- (Record Time-Out)
+  
+
+  (Record Time-In) .> (Authenticate via Biometric) : <<include>>
+  (Record Time-Out) .> (Authenticate via Biometric) : <<include>>
+
+  HR -- (View Attendance Records)
+  HR -- (Generate Attendance Reports)
+  HR -- (Manage Employee Profiles)
+
+  Admin -- (Manage User Accounts)
+  Admin -- (Assign Roles)
+  Admin -- (View All Attendance Records)
+}
+@enduml
