@@ -7,7 +7,7 @@ This page outlines the 8-week Agile sprint plan for the Biometric Integrated Tim
 <details>
 <summary><strong>Sprint 1: Foundation & Connectivity (Weeks 1-2)</strong></summary>
 
-**Goal:** A running server that can talk to the database and a basic "Hello World" from the Biometric Device.
+**Goal:** A running server that can talk to the database from the Biometric Device.
 
 **Backend Team:**
 - Initialize Express.js project with TypeScript (recommended for stability).
