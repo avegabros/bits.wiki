@@ -1,4 +1,4 @@
-
+Problems Encountered in Integrating ZKTeco Biometric Devices
 
 -Lack of Official Node.js SDK Support
 ZKTeco biometric devices primarily provide stable SDKs for C#, Java, and PHP, while Node.js support is limited or unofficial, resulting in unstable or failed device connections.
