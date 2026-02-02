@@ -15,6 +15,7 @@ It ensures accurate attendance records, reduces manual errors, and provides HR a
 6. [Technologies](Technologies)
 7. [Sprint Plan](Sprint-Plan)
 8. [Risks](Risks)
+9. [QA Checklist](QA-Checklist)
 ---
 
 ## Key Features
