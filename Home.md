@@ -20,6 +20,12 @@ It ensures accurate attendance records, reduces manual errors, and provides HR a
 11. [Possible Solutions](Possible-Solutions)
 ---
 
+## SPRINT MEETING SCHEDULES
+-FEBRUARY 7 , 2026
+-FEBRUARY 24 , 2026
+-MARCH 12 , 2026
+-MARCH 28 , 2026
+
 ## Key Features
 - Biometric time-in and time-out for employees
 - Accurate and secure attendance records
