@@ -1,31 +1,39 @@
-Accomplished: 
-BACKEND
-Register new Employees 
- Authentication for Hr AND aDMIN
-sET UP SWAGGER API
-CHECKOUT AND CHECK IN
 
-FRONTEND:
-STILL A MOCK DATA
-mAIN LAYOUT SA SIDEBAR UG NAV BAR
-LOG IN
+**Due Date:** February 14
 
-QA:
-TESTING OF API
+---
 
-TO DO
-MAKE ENVIROMENT FILES FOR FRONTEND
+## ✅ Accomplished
 
-REMOVE
-CHANGE REAL TIME MONITORING
-MY ATTENDANCE
+### Backend
+- Implemented employee registration
+- Authentication system for **HR** and **Admin**
+- Set up Swagger API documentation
+- Implemented check-in and check-out functionality
 
-DEV OPS 
-REPLICATE 
-CHECKING OF END POINTS 
+### Frontend
+- Main layout created (Sidebar & Navbar)
+- Login page completed
+- Currently using mock data
 
-DUE FEB 14
+### QA
+- API testing completed
 
+---
 
+## 🛠 To Do
+- Create environment files for the frontend
+
+---
+
+## 🔄 Updates / Changes
+- Remove Real-Time Monitoring feature
+- Remove "My Attendance" feature
+
+---
+
+## 🚀 DevOps
+- Replication setup
+- Endpoint checking and validation
 
 
