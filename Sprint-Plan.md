@@ -30,12 +30,10 @@ This page outlines the 8-week Agile sprint plan for the Biometric Integrated Tim
 **Goal:** An employee can scan a finger, and it saves to the database.
 
 **Backend:**
-- Implement the "Real-time Monitor" or "Polling" logic using the ZKTeco SDK to listen for attendance events.
 - Create API endpoints: `POST /login`, `GET /attendance/my-history`.
 
 **Frontend:**
 - Connect the Login page to the Backend API.
-- Build the "My Attendance" dashboard for employees.
 
 **DevOps:**
 - Dockerize the Postgres database so everyone has the same local data.
