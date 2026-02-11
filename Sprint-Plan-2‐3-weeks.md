@@ -16,20 +16,20 @@
 - Login page completed
 - Currently using mock data
 
-### QA
-- API testing completed
+
+- API testing
 
 ---
 
 ## 🛠 To Do
 - Create environment files for the frontend
-
+- API testing
 ---
 
 ## 🔄 Updates / Changes
 - Remove Real-Time Monitoring feature
 - Remove "My Attendance" feature
-
+- Generate Attendance Reports
 ---
 
 ## 🚀 DevOps
