@@ -16,14 +16,13 @@
 - Login page completed
 - Currently using mock data
 
-
-- API testing
-
 ---
 
 ## 🛠 To Do
 - Create environment files for the frontend
 - API testing
+- Finalize docker-compose.yml to run Frontend, Backend, and DB together.
+
 ---
 
 ## 🔄 Updates / Changes
