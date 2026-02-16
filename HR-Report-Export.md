@@ -36,15 +36,15 @@
 <details>
 <summary><strong>Report Filters (VERY IMPORTANT)</strong></summary>
 
-Start Date
+* Start Date
 
-End Date
+* End Date
 
-Department 
+* Department 
 
-Specific Employee 
+* Specific Employee 
 
-Status 
+* Status 
 
 </details>
 
