@@ -5,6 +5,13 @@ It ensures accurate attendance records, reduces manual errors, and provides HR a
 
 ---
 
+```plantuml
+@startuml
+Bob -> Alice : hello
+@enduml
+```
+
+
 ## Table of Contents
 
 1. [Goals](Goals)
