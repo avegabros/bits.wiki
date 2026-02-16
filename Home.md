@@ -42,7 +42,7 @@ FOR MORE INFORMATION:
 
 [PROJECTBITS.pptx](https://github.com/user-attachments/files/24873156/PROJECTBITS.pptx)
 
-
+BITS ROLES
 ```mermaid
 
 graph TD
@@ -77,9 +77,10 @@ graph TD
     Admin --> AR
     Admin --> AVR
 ```
-```mermaid
+
 %% Employee Activity Diagram
-%% Covers: Authenticate, Time-In, Time-Out
+
+```mermaid
 
 flowchart TD
     Start([Start])
@@ -113,8 +114,11 @@ flowchart TD
     TimeOutCheck -- No --> RejectTO --> End
 ```
 
-```mermaid
+
 %% HR Staff Activity Diagram
+
+```mermaid
+
 
 flowchart TD
     Start([Start])
