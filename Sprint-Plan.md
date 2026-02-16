@@ -51,7 +51,7 @@ This page outlines the 8-week Agile sprint plan for the Biometric Integrated Tim
 - Create an endpoint to export data (CSV/PDF) for the HR report requirements.
 
 **Frontend:**
-- Build the Admin Dashboard (User Management table, Daily Attendance view).
+- Build the Admin Dashboard (Daily Attendance view).
 - Implement the Report Generation button.
 
 </details>
