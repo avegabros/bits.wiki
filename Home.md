@@ -5,20 +5,6 @@ It ensures accurate attendance records, reduces manual errors, and provides HR a
 
 ---
 
-```plantuml
-@startuml
-Bob -> Alice : hello
-@enduml
-```
-
-```mermaid
-sequenceDiagram
-    Alice->>John: Hello John, how are you?
-    John-->>Alice: Great!
-    Alice-)John: See you later!
-```
-
-
 
 
 ## Table of Contents
@@ -58,11 +44,6 @@ FOR MORE INFORMATION:
 
 
 ```mermaid
-%% Use Case Diagram for Biometric Timekeeping System
-%% Copy this into GitHub Wiki directly
-%% Mermaid supports 'usecaseDiagram'
-
-%% Mermaid doesn't have official use case syntax, we use graph TD
 
 graph TD
     %% Actors
@@ -96,7 +77,42 @@ graph TD
     Admin --> AR
     Admin --> AVR
 ```
-![Use Case Diagram](https://www.plantuml.com/plantuml/svg/TP2zKWCn38HxFuNeae8Nk1Ga_3130pCG2afXAud0bczicP2t9yxTd3CCkBEq--tQowoOj0HlBdH7WG03Rz4egoUu2xsF1o9OgP8u54jmx-FUc9FBT2yM1Tuv1jB45XmgBWnlO7OzpRxGixkQmv4kC7kZF3S0tQhKkx959Q0nPc4CG7Mlh7AKoRJcG9SFKetZtYT2Tm0zBXom_CRNqptJ1ra5Lte_n6Z5i2nE0lAPOFOOp-Gs9jT4u_YrTzMBxGDyt8u8SRmnPcGDBP-AjfhhWGNqpLdpFoLRQYmwnTwWjyNNv7rCdonRsCMIyb_TsrCRfTMRQfwRkbkI0w2rb8_8GP0rzcP9uahmFm00)
+```mermaid
+%% Employee Activity Diagram
+%% Covers: Authenticate, Time-In, Time-Out
+
+flowchart TD
+    Start([Start])
+    ScanBiometric[Scan biometric data]
+    BiometricCheck{Valid Biometric?}
+    AuthSuccess[Authenticate employee]
+    AuthFail[Deny access]
+    ActionType{Action? Time-In / Time-Out}
+
+    TimeInCheck{Already timed in?}
+    RecordTI[Record time-in & update log]
+    RejectTI[Reject duplicate time-in]
+
+    TimeOutCheck{Time-in exists?}
+    RecordTO[Record time-out & calculate hours]
+    RejectTO[Reject time-out]
+
+    End([End])
+
+    Start --> ScanBiometric --> BiometricCheck
+    BiometricCheck -- Yes --> AuthSuccess --> ActionType
+    BiometricCheck -- No --> AuthFail --> End
+
+    ActionType -- Time-In --> TimeInCheck
+    ActionType -- Time-Out --> TimeOutCheck
+
+    TimeInCheck -- No --> RecordTI --> End
+    TimeInCheck -- Yes --> RejectTI --> End
+
+    TimeOutCheck -- Yes --> RecordTO --> End
+    TimeOutCheck -- No --> RejectTO --> End
+```
+
 
 ![Use Case Diagram](https://www.plantuml.com/plantuml/svg/PP2zJWCn48JxVOgbkxo2Kv1826YWE0GIfHLFWf5lrzYRtEkp5uaVwKhFzytOygvRR7QU2jtO1oPmdF8facKhuCUHzsQG5EK0VeeIJww8yNtHcUXQfV2MCNFyyneEsbBVKXXnMPWVFREiukphZ6uEyv67VQrDB_X9RpViRn0Utj4tn1nUQug6zVQMK3fuUDQhDkBJv_zTurnIFb9uGLb8GzLcND6oUZayGD1MoulZy4vdAHhJRz9DA-tSMtxf6m00)
 
