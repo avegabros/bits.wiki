@@ -113,8 +113,36 @@ flowchart TD
     TimeOutCheck -- No --> RejectTO --> End
 ```
 
+```mermaid
+%% HR Staff Activity Diagram
 
-![Use Case Diagram](https://www.plantuml.com/plantuml/svg/PP2zJWCn48JxVOgbkxo2Kv1826YWE0GIfHLFWf5lrzYRtEkp5uaVwKhFzytOygvRR7QU2jtO1oPmdF8facKhuCUHzsQG5EK0VeeIJww8yNtHcUXQfV2MCNFyyneEsbBVKXXnMPWVFREiukphZ6uEyv67VQrDB_X9RpViRn0Utj4tn1nUQug6zVQMK3fuUDQhDkBJv_zTurnIFb9uGLb8GzLcND6oUZayGD1MoulZy4vdAHhJRz9DA-tSMtxf6m00)
+flowchart TD
+    Start([Start])
+    ViewAttendance[View attendance records]
+    SelectReport[Select report period]
+    GenerateReport[Generate attendance report]
+    DownloadReport[Download report]
+    End([End])
 
-![Use Case Diagram](https://www.plantuml.com/plantuml/svg/NP0nRiCm34LtdeBTd2lOGsEqw9QfI7TM-d44o98XqZLy-yesWW3PAF2_zmMUrQJOF4Pwipj6i8nX4B9W4TpxCII-AWfV9CbGzyduA-Q5QEUexPs3AikUzABttop5TzH-8y8PpniipkKvMKVXnatlBEJ4javuFt4jJTny58ZXHCpjCNB2yiBMNQyQXiGbHtI4gDXyrya_s6CyE0-J47NdBjc7sxfpN944UFZ3mCqdfFxex-5uFb_waQg4sf-0XNLLmyW5BXTVEzJoHEUQs0xv3m00)
+    Start --> ViewAttendance --> 
+    SelectReport --> GenerateReport --> DownloadReport --> End
+```
+Admin Activity Diagram
+```mermaid
 
+flowchart TD
+    Start([Start])
+    Dashboard[Access admin dashboard]
+    SelectUser[Select user account]
+    ActionType{Action? Create / Update / Deactivate}
+    CreateUser[Create new user account & assign role]
+    UpdateUser[Update user details & modify role]
+    DeactivateUser[Deactivate user account]
+    ViewRecords[View system-wide records]
+    End([End])
+
+    Start --> Dashboard --> SelectUser --> ActionType
+    ActionType -- Create --> CreateUser --> ViewRecords --> End
+    ActionType -- Update --> UpdateUser --> ViewRecords --> End
+    ActionType -- Deactivate --> DeactivateUser --> ViewRecords --> End
+```
