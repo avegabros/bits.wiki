@@ -1,6 +1,7 @@
-""CONTAINS DATA HR NEEDS FOR REPORTING:""
+# CONTAINS DATA HR NEEDS FOR REPORTING
 
-""Employee Information:""
+<details>
+<summary><strong>Employee Information</strong></summary>
 
 * Employee ID
 
@@ -10,7 +11,10 @@
 
 * Employment Status 
 
-""Attendance Details:""
+</details>
+
+<details>
+<summary><strong>Attendance Details</strong></summary>
 
 * Date
 
@@ -27,8 +31,10 @@
 * Overtime Hours
 
 * Attendance Status (Present / Late / Absent)
+</details>
 
-""Report Filters (VERY IMPORTANT):""
+<details>
+<summary><strong>Report Filters (VERY IMPORTANT)</strong></summary>
 
 Start Date
 
@@ -40,7 +46,10 @@ Specific Employee
 
 Status 
 
-""HR ATTENDACE REPORT CSV/PDF OUTPUT:""
+</details>
+
+<details>
+<summary><strong>HR ATTENDACE REPORT CSV/PDF OUTPUT</strong></summary>
 
 * Company Name
 
@@ -59,3 +68,6 @@ Summary Section:
 * Total Late
 
 * Total Absences
+
+
+</details>
