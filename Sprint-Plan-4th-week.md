@@ -1,5 +1,5 @@
-1. Branch Module
-Biometric Tab per Branch
+**1. Branch Module**
+**Biometric Tab per Branch**
 
 Each branch must have its own Biometric Tab.
 
@@ -9,8 +9,8 @@ Authorized Admin and HR users should be able to switch between branches when vie
 
 Data must be isolated per branch.
 
-2. Shift Configuration
-Supported Shifts
+**2. Shift Configuration**
+**Supported Shifts**
 
 Morning Shift
 
@@ -30,7 +30,7 @@ Shift Type (Morning/Night)
 
 ⚠️ Attendance must not record time only. It must always store complete date + time.
 
-3. Attendance and Reporting Fixes
+**3. Attendance and Reporting Fixes**
 3.1 Fix Inaccurate Reports (Admin & HR Pages)
 
 Reports must:
@@ -94,7 +94,7 @@ Monthly Reports
 
 Excel Export
 
-4. Late Calculation Enhancement
+**4. Late Calculation Enhancement**
 
 Late computation must include:
 
@@ -116,7 +116,7 @@ Store late value in total minutes.
 Display format:
 
 0 hr 17 min
-5. Remove Leave Feature (HR Module)
+**5. Remove Leave Feature (HR Module)**
 
 Remove Leave Management from HR module.
 
@@ -130,7 +130,7 @@ Late
 
 Absent
 
-6. Excel Export Requirements
+**6. Excel Export Requirements**
 
 Exported Excel must match exactly what is displayed in the system report.
 
@@ -156,8 +156,8 @@ Status (Present / Late / Absent)
 
 No discrepancies between system report and Excel output.
 
-7. Storage and Authentication
-Session Handling
+**7. Storage and Authentication**
+**Session Handling**
 
 Do NOT use Local Storage.
 
@@ -171,7 +171,7 @@ Use secure cookies.
 
 Use HttpOnly flag if supported.
 
-8. Prisma Database Updates
+**8. Prisma Database Updates**
 Attendance Model Required Fields
 checkIn
 checkOut
@@ -193,24 +193,24 @@ Implement audit tracking for edited records.
 
 Prevent duplicate attendance per employee per date.
 
-Summary of System Improvements
+**Summary of System Improvements**
 
-Branch-based biometric tab
+* Branch-based biometric tab
 
-Proper shift tracking with full date
+* Proper shift tracking with full date
 
-Accurate Admin and HR reports
+* Accurate Admin and HR reports
 
-Recent logs sorted descending
+* Recent logs sorted descending
 
-Daily attendance summary by department
+* Daily attendance summary by department
 
-Absences included in reports
+* Absences included in reports
 
-Late calculation with hours and minutes
+* Late calculation with hours and minutes
 
-Excel export mirrors system report
+* Excel export mirrors system report
 
-Secure cookie-based authentication
+* Secure cookie-based authentication
 
-Prisma database updated for tracking check-in and check-out changes
+* Prisma database updated for tracking check-in and check-out changes
