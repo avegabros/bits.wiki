@@ -116,6 +116,7 @@ Store late value in total minutes.
 Display format:
 
 0 hr 17 min
+
 **5. Remove Leave Feature (HR Module)**
 
 Remove Leave Management from HR module.
