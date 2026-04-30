@@ -145,3 +145,16 @@ STATUS
  * Pass
  * Pass
 </details>
+
+### ATTENDANCE
+<details>
+<summary><strong>TEST CASES</strong></summary> 
+ * Calendar 
+ * Export Attendance
+ * Companies
+ * Search bar
+ * Branches
+ * Departments
+ * Status
+ * Attendance logs
+</details>
