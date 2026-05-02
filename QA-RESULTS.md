@@ -1,4 +1,5 @@
-#   ADMIN TESTING RESULTS
+<details>
+<summary><strong> ADMIN TESTING RESULTS</strong></summary>
 <details>
 <summary><strong>FOR TESTING</strong></summary>
  TEST CASES 
@@ -844,6 +845,7 @@ STATUS
 
  * Pass
  * Pass
+</details>
 </details>
 
 
