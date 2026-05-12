@@ -36,7 +36,8 @@ FOR MORE INFORMATION:
 
 [PROJECTBITS.pptx](https://github.com/user-attachments/files/24873156/PROJECTBITS.pptx)
 
-[BITS_usermanual.pdf](https://github.com/user-attachments/files/27327958/BITS_usermanual.pdf)
+[BITS User Manual.pdf](https://github.com/user-attachments/files/27619054/BITS.User.Manual.pdf)
+
 
 
 
