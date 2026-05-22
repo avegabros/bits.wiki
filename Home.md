@@ -38,6 +38,8 @@ FOR MORE INFORMATION:
 
 [BITS User Manual.pdf](https://github.com/user-attachments/files/27619054/BITS.User.Manual.pdf)
 
+UPDATED:
+[BITS.pptx](https://github.com/user-attachments/files/28132325/BITS.pptx)
 
 
 
